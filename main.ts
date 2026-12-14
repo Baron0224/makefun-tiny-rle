@@ -1,2 +1,1 @@
-import q from"fs";let z=q.globSync("/input/*")[0];
-q.writeFile(z.replace(/in/g,"out"),(q.readFileSync(z)+"").replace(/^.*\n|(\w)\1*/g,(m,c)=>c?m.length+c:""),w=>0)
+n = require('fs'),n.writeFileSync(n.globSync('/input/*') [0].replace(/in/g,'out'),n.readFileSync(n.globSync('/input/*') [0], 'utf8').replace(/.*\n/,'').replace(/(.)\1*/g, b => b.length + b[0]))
